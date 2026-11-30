@@ -709,12 +709,12 @@
       .ef-caption span { font-size: 11px; }
     }
 
-    /* ---------- Credits: a faint fixed line along the very bottom edge, under the controls ---------- */
+    /* ---------- Credits: a faint fixed line along the very top edge, above the chapter title ---------- */
     #credits {
       position: fixed;
       z-index: 3;
       left: 50%;
-      bottom: max(1px, calc(env(safe-area-inset-bottom) - 14px));
+      top: max(1px, calc(env(safe-area-inset-top) - 14px));
       transform: translateX(-50%);
       font-size: 11px;
       line-height: 14px;
